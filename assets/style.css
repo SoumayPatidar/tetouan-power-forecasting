@@ -1,0 +1,30 @@
+/* simple style for the dashboard (Dash loads every file in the assets folder) */
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f6f7f9; color: #222; }
+.sidebar { position: fixed; top: 0; left: 0; bottom: 0; width: 250px; padding: 16px;
+           background: #ffffff; border-right: 1px solid #ddd; overflow-y: auto; box-sizing: border-box; }
+.content { margin-left: 250px; padding: 20px 32px; max-width: 1200px; box-sizing: border-box; }
+.link { display: block; padding: 7px 10px; margin: 2px 0; border-radius: 6px; color: #222;
+        text-decoration: none; font-size: 14px; }
+.link:hover { background: #eef2f7; }
+.link.active { background: #1f77b4; color: #fff; }
+.caption { color: #666; font-size: 13px; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
+.half { flex: 1 1 420px; min-width: 0; }
+.metric { flex: 1 1 160px; background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 12px; }
+.metric-label { color: #666; font-size: 13px; }
+.metric-value { font-size: 24px; font-weight: bold; margin-top: 4px; }
+.metric-note { color: #444; font-size: 13px; margin-top: 4px; }
+.table-wrap { overflow-x: auto; margin: 12px 0; }
+.table { border-collapse: collapse; background: #fff; font-size: 14px; }
+.table th, .table td { border: 1px solid #ddd; padding: 6px 10px; text-align: right; white-space: nowrap; }
+.table th { background: #eef2f7; }
+.table td:first-child, .table th:first-child { text-align: left; }
+.info { background: #e8f1fb; border-left: 4px solid #1f77b4; padding: 10px 14px; margin: 12px 0; }
+.button { display: inline-block; background: #1f77b4; color: #fff; padding: 8px 14px;
+          border-radius: 6px; text-decoration: none; margin-top: 10px; }
+.radio label { margin-right: 16px; }
+label { display: block; font-weight: bold; margin-top: 14px; margin-bottom: 4px; }
+@media (max-width: 800px) {
+  .sidebar { position: static; width: 100%; border-right: none; border-bottom: 1px solid #ddd; }
+  .content { margin-left: 0; padding: 16px; }
+}
